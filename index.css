@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Custom styles for elderly-friendly fonts */
+body {
+  font-family: 'Inter', sans-serif; /* Readable sans-serif */
+  font-size: 18px; /* Large base size */
+}
